@@ -1,0 +1,27 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%lld" : {
+
+    },
+    "%lld dBm" : {
+
+    },
+    "Device Details" : {
+
+    },
+    "History" : {
+
+    },
+    "Scanner" : {
+
+    },
+    "Scanning..." : {
+
+    },
+    "Searching for devices" : {
+
+    }
+  },
+  "version" : "1.1"
+}

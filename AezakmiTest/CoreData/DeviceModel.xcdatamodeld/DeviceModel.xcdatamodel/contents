@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<model type="com.apple.IDECoreDataModeler.DataModel" documentVersion="1.0" lastSavedToolsVersion="21754" userEntities="5" systemEntities="0" usesPlainNaming="false">
+    <entity name="DeviceEntity" representedClassName="DeviceEntity" syncable="YES" codeGenerationType="class">
+        <attribute name="deviceName" optional="YES" attributeType="String"/>
+        <attribute name="deviceType" attributeType="String"/>
+        <attribute name="macAddress" optional="YES" attributeType="String"/>
+        <attribute name="rssi" optional="YES" attributeType="Integer 16" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="status" optional="YES" attributeType="String"/>
+        <attribute name="uuid" optional="YES" attributeType="String"/>
+        <attribute name="ipAddress" optional="YES" attributeType="String"/>
+        <relationship name="scanSession" maxCount="1" deletionRule="Nullify" destinationEntity="ScanSession" inverseName="devices" inverseEntity="ScanSession"/>
+    </entity>
+    <entity name="ScanSession" representedClassName="ScanSession" syncable="YES" codeGenerationType="class">
+        <attribute name="timestamp" attributeType="Date" usesScalarValueType="NO"/>
+        <relationship name="devices" toMany="YES" deletionRule="Cascade" destinationEntity="DeviceEntity" inverseName="scanSession" inverseEntity="DeviceEntity"/>
+    </entity>
+</model>
+
